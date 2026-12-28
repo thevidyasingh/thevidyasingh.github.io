@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vidya Singh — Official Links</title>
+<meta name="description" content="All official social media links of Vidya Singh in one place.">
+<meta name="theme-color" content="#f7f1e3">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vidya Singh — Official Links">
+<meta property="og:description" content="One page for every place you can find me.">
+<meta property="og:image" content="avatar.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/jpeg" href="avatar.jpg">
+<link rel="shortcut icon" type="image/jpeg" href="avatar.jpg">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-512.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vidya Singh">
+<style>
+/* Old-school classic: letterpress card, system serif = instant load */
+:root{color-scheme:light;--paper:#f7f1e3;--card:#fffdf6;--ink:#211a12;--ink-2:#6b5f4c;
+--red:#8c2b1b;--gold:#9a7418;--line:rgba(33,26,18,.28);
+--ease:cubic-bezier(.22,1,.36,1);
+--serif:Georgia,"Times New Roman",Times,serif;
+--sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);min-height:100dvh;
+overflow-x:hidden;overscroll-behavior-y:none;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .13 0 0 0 0 .1 0 0 0 0 .05 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{position:relative;max-width:460px;margin:0 auto;
+padding:calc(22px + env(safe-area-inset-top)) 16px calc(36px + env(safe-area-inset-bottom))}
+/* the card: double-rule frame like an old visiting card */
+.frame{background:var(--card);border:1.5px solid var(--ink);outline:1px solid var(--line);
+outline-offset:-9px;padding:38px 26px 30px;text-align:center;
+box-shadow:0 18px 44px rgba(74,52,20,.16);animation:fade .5s var(--ease) both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.est{font-size:10.5px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--ink-2)}
+.rule{border:none;border-top:2.5px solid var(--ink);margin:14px auto 3px;width:100%}
+.rule.thin{border-top:1px solid var(--ink);margin:0 auto 26px}
+.avatar-ring{width:104px;height:104px;margin:0 auto 18px;border-radius:50%;padding:3px;
+border:1.5px solid var(--gold);outline:1px solid var(--line);outline-offset:3px}
+.avatar,.initials{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;
+filter:sepia(.18) saturate(1.05)}
+.initials{display:none;place-items:center;font-family:var(--serif);font-size:32px;color:var(--red);background:#f3ead2}
+h1{font-family:var(--serif);font-size:clamp(31px,8.8vw,42px);font-weight:700;letter-spacing:.01em;line-height:1.1}
+.handle{margin-top:8px;font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--red)}
+.tagline{margin-top:12px;font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink-2);line-height:1.5}
+.orn{display:flex;align-items:center;gap:12px;margin:22px auto 4px;max-width:240px;color:var(--gold)}
+.orn::before,.orn::after{content:"";height:1px;flex:1;background:var(--line)}
+.orn span{font-size:15px;line-height:1}
+/* social row: ink stamps */
+.socials{display:grid;grid-template-columns:repeat(4,50px);gap:10px;justify-content:center;margin:20px 0 6px}
+.socials a{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:var(--brand);
+border:1.5px solid var(--line);background:transparent;text-decoration:none;
+opacity:0;animation:fade .5s var(--ease) forwards;transition:transform .15s var(--ease),border-color .15s}
+.socials svg{width:22px;height:22px;fill:currentColor}
+.socials a:active{transform:scale(.9);border-color:var(--ink)}
+@media (hover:hover){.socials a:hover{transform:translateY(-2px);border-color:var(--ink)}}
+@media (min-width:480px){.socials{grid-template-columns:repeat(8,46px);gap:7px}.socials a{width:46px;height:46px}}
+/* classic index list with dotted leaders */
+.section{margin:26px 0 6px;font-size:11px;font-weight:700;letter-spacing:.32em;
+text-transform:uppercase;color:var(--ink-2)}
+.links{text-align:left}
+.card{display:flex;align-items:center;gap:14px;min-height:66px;padding:10px 2px;
+border-bottom:1px solid rgba(33,26,18,.16);color:var(--ink);text-decoration:none;cursor:pointer;
+user-select:none;-webkit-user-select:none;opacity:0;animation:fade .5s var(--ease) forwards;
+transition:transform .14s var(--ease),background .14s}
+.card:first-child{border-top:1px solid rgba(33,26,18,.16)}
+.card:active{transform:scale(.985);background:#f7efdb}
+@media (hover:hover){.card:hover{background:#f7efdb}.card:hover .arrow{transform:translateX(4px);color:var(--red)}}
+.card .badge{width:44px;height:44px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;
+border:1.5px solid var(--line);color:var(--brand);background:#fff}
+.card .badge svg{width:21px;height:21px;fill:currentColor}
+.card .txt{min-width:0}
+.card .title{display:block;font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.2}
+.card .sub{display:block;font-size:12.5px;color:var(--ink-2);margin-top:2px;letter-spacing:.02em;
+white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .leader{flex:1;border-bottom:2px dotted rgba(33,26,18,.35);margin:0 2px;transform:translateY(6px);min-width:14px}
+.card .arrow{flex:0 0 auto;color:var(--ink-2);transition:transform .18s var(--ease),color .18s}
+.arrow svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.share{width:100%;min-height:56px;margin-top:26px;border:1.5px solid var(--ink);border-radius:2px;
+background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:13px;font-weight:700;
+letter-spacing:.22em;text-transform:uppercase;cursor:pointer;display:flex;align-items:center;
+justify-content:center;gap:10px;transition:transform .14s var(--ease)}
+.share svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.share:active{transform:scale(.975)}
+.install-btn{display:none;width:100%;min-height:52px;margin-top:12px;border:1.5px dashed var(--gold);
+border-radius:2px;background:transparent;color:#6e5208;font-family:var(--sans);font-size:14px;font-weight:700;cursor:pointer}
+.install-btn.show{display:block}
+footer{margin-top:24px;font-size:10.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-2)}
+.toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));z-index:70;
+transform:translate(-50%,16px);opacity:0;pointer-events:none;background:var(--ink);color:var(--paper);
+font-size:14px;font-weight:600;padding:12px 20px;border-radius:2px;
+transition:opacity .25s ease,transform .25s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sheet .open-btn{text-decoration:none}
+@media (max-width:639px){
+  .wrap{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+  .share{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));
+  width:auto;z-index:40;margin-top:0;box-shadow:0 14px 30px rgba(33,26,18,.3)}
+  .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
+  .frame{padding:32px 20px 26px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important}
+  .socials a,.card{opacity:1}
+}
+/* ===== App experience v4 ===== */
+.card{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.card:active{transform:scale(.975)}
+.socials a:active{transform:scale(.92)}
+.sheet-backdrop{position:fixed;inset:0;background:rgba(28,20,4,.45);backdrop-filter:blur(6px);
+  opacity:0;pointer-events:none;transition:opacity .28s ease;z-index:60}
+.sheet-backdrop.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:50%;bottom:0;transform:translate(-50%,105%);width:min(520px,100%);
+  background:#fff;border-radius:30px 30px 0 0;padding:14px 24px calc(26px + env(safe-area-inset-bottom));
+  z-index:61;transition:transform .38s cubic-bezier(.32,.72,.24,1);box-shadow:0 -18px 50px rgba(60,40,0,.25);
+  text-align:center}
+.sheet.open{transform:translate(-50%,0)}
+.sheet .grab{width:44px;height:5px;border-radius:99px;background:#e3d9c2;margin:0 auto 20px}
+.sheet .big-badge{width:92px;height:92px;border-radius:28px;margin:0 auto 16px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;box-shadow:0 16px 34px rgba(60,40,0,.22)}
+.sheet .big-badge svg{width:50px;height:50px;fill:currentColor}
+.sheet[data-icon="instagram"] .big-badge{background:linear-gradient(45deg,#FEDA75,#FA7E1E,#D62976,#962FBF,#4F5BD5)}
+.sheet h3{font-size:26px;font-weight:800;letter-spacing:-.01em}
+.sheet .sheet-handle{color:#7c4d03;font-weight:700;margin-top:4px}
+.sheet .sheet-desc{color:var(--ink-2);margin:10px auto 22px;max-width:340px;line-height:1.55;font-size:15px}
+.sheet .open-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;
+  border:none;border-radius:17px;background:#17150f;color:#fff;font-size:16.5px;font-weight:750;cursor:pointer;
+  font-family:inherit;box-shadow:0 12px 26px rgba(23,21,15,.28)}
+.sheet .open-btn:active{transform:scale(.98)}
+.sheet .copy-btn{width:100%;min-height:52px;margin-top:11px;border:1.5px solid #e7ddc6;border-radius:17px;
+  background:#fffdf7;color:#17150f;font-size:15.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.sheet .close-x{position:absolute;top:16px;right:16px;width:38px;height:38px;border:none;border-radius:50%;
+  background:#f4eedd;color:#17150f;font-size:19px;cursor:pointer;line-height:1}
+.install-btn{display:none;width:100%;min-height:56px;margin-top:12px;border:1.5px dashed #c9a44a;border-radius:18px;
+  background:#fffaf0;color:#6e4608;font-size:15.5px;font-weight:750;cursor:pointer;font-family:inherit}
+.install-btn.show{display:block}
+@media (min-width:640px){
+  .sheet{bottom:50%;border-radius:30px;transform:translate(-50%,calc(50% + 40px)) scale(.96);opacity:0;pointer-events:none;
+    transition:transform .32s cubic-bezier(.32,.72,.24,1),opacity .25s ease}
+  .sheet.open{transform:translate(-50%,50%) scale(1);opacity:1;pointer-events:auto}
+  .sheet .grab{display:none}
+}
+@media (prefers-reduced-motion:reduce){.sheet,.sheet-backdrop{transition:none}}
+
+
+
+
+
+.sheet{max-height:92dvh;overflow-y:auto;border-radius:22px 22px 0 0}
+
+/* PC / desktop layout */
+@media (min-width:820px){
+  body{background:radial-gradient(900px 520px at 50% -120px,#fbf3dd,transparent 65%),var(--paper)}
+  .wrap{max-width:920px;padding:44px 28px 52px}
+  .frame{display:grid;grid-template-columns:320px 1fr;column-gap:52px;
+    padding:46px 48px 38px;text-align:left}
+  .est,.rule{grid-column:1/-1;text-align:center}
+  .rule.thin{margin-bottom:34px}
+  header{grid-column:1;grid-row:4/8;text-align:center;align-self:start;position:sticky;top:44px}
+  .avatar-ring{width:132px;height:132px}
+  h1{font-size:42px}
+  .socials{grid-template-columns:repeat(4,50px)}
+  .section{grid-column:2;margin-top:2px;text-align:left}
+  .links{grid-column:2}
+  .card{min-height:70px}
+  .share{grid-column:2}
+  .install-btn{grid-column:2}
+  footer{grid-column:1/-1;text-align:center;margin-top:34px}
+}
+@media (min-width:1200px){.wrap{max-width:980px}}
+
+/* Phone sheet fix: compact, never cut off by browser bar */
+@media (max-width:639px){
+  .sheet{width:calc(100% - 16px);bottom:8px;border-radius:26px;
+    max-height:calc(100dvh - 24px);overflow-y:auto;
+    padding:10px 20px calc(18px + env(safe-area-inset-bottom))}
+  .sheet .grab{margin:0 auto 12px}
+  .sheet .big-badge{width:68px;height:68px;border-radius:21px;margin-bottom:10px}
+  .sheet .big-badge svg{width:38px;height:38px}
+  .sheet h3{font-size:23px}
+  .sheet .sheet-desc{margin:7px auto 15px;font-size:14.5px}
+  .sheet .open-btn{min-height:52px}
+  .sheet .copy-btn{min-height:48px;margin-top:9px}
+  .sheet .close-x{top:12px;right:12px}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="frame">
+    <p class="est">Official Links</p>
+    <hr class="rule"><hr class="rule thin">
+    <header>
+      <div class="avatar-ring">
+        <img class="avatar" id="avatar" src="avatar.jpg" alt="Portrait of Vidya Singh" width="104" height="104" fetchpriority="high">
+        <div class="initials" id="initials" aria-hidden="true">VS</div>
+      </div>
+      <h1>Vidya Singh</h1>
+      <p class="handle">@thevidyasingh</p>
+      <p class="tagline">One page for every place you can find me.</p>
+      <div class="orn" aria-hidden="true"><span>&#10086;</span></div>
+      <nav class="socials" id="socials" aria-label="Social profiles"></nav>
+    </header>
+    <h2 class="section">Follow Me</h2>
+    <section class="links" id="links" aria-label="All links"></section>
+    <button class="share" id="share" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+      Share this page
+    </button>
+<div class="sheet-backdrop" id="sheetBackdrop"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="grab" aria-hidden="true"></div>
+  <button class="close-x" id="sheetClose" type="button" aria-label="Close">&times;</button>
+  <div class="big-badge" id="sheetBadge"></div>
+  <h3 id="sheetTitle"></h3>
+  <p class="sheet-handle" id="sheetHandle"></p>
+  <p class="sheet-desc" id="sheetDesc"></p>
+  <a class="open-btn" id="sheetOpen" href="#" target="_blank" rel="noopener noreferrer"></a>
+  <button class="copy-btn" id="sheetCopy" type="button">Copy profile link</button>
+</div>
+
+    <footer>&copy; <span id="year"></span> Vidya Singh</footer>
+  </div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
+<noscript><p style="text-align:center;padding:16px">Please enable JavaScript to see the links.</p></noscript>
+<script>
+"use strict";
+const LINKS = [
+  { title: "Instagram", subtitle: "@thevidyasingh",          url: "https://www.instagram.com/thevidyasingh/", icon: "instagram", colour: "#E4405F" },
+  { title: "YouTube",   subtitle: "@thevidyasingh",          url: "https://www.youtube.com/@thevidyasingh",   icon: "youtube",   colour: "#FF0000" },
+  { title: "Facebook",  subtitle: "@thevidyasingh",          url: "https://www.facebook.com/thevidyasingh",   icon: "facebook",  colour: "#1877F2" },
+  { title: "X (Twitter)", subtitle: "@thevidyasingh_",       url: "https://x.com/thevidyasingh_",             icon: "x",         colour: "#000000" },
+  { title: "Threads",   subtitle: "@thevidyasingh",          url: "https://www.threads.net/@thevidyasingh",   icon: "threads",   colour: "#000000" },
+  { title: "Pinterest", subtitle: "@thevidyasingh",          url: "https://www.pinterest.com/thevidyasingh/", icon: "pinterest", colour: "#BD081C" },
+  { title: "Rumble",    subtitle: "@thevidyasingh",          url: "https://rumble.com/user/thevidyasingh",    icon: "rumble",    colour: "#85C742" },
+  { title: "Bluesky",   subtitle: "@thevidyasingh.bsky.social", url: "https://bsky.app/profile/thevidyasingh.bsky.social", icon: "bluesky", colour: "#1185FE" }
+];
+const ICONS = {
+  instagram:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>',
+  facebook:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>',
+  youtube:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>',
+  whatsapp:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3ZM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8Zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.1 24l6.3-1.7A11.8 11.8 0 1 0 12 .2Z"/></svg>',
+  telegram:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.4 18.8 19c-.2 1-.8 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.8 8.7-7.9c.4-.3-.1-.5-.6-.2L6.8 12.9 2.2 11.4c-1-.3-1-1 .2-1.5l18-6.9c.8-.3 1.6.2 1.5 1.4Z"/></svg>',
+  x:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>',
+  snapchat:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c3 0 5.2 2.3 5.2 5.4 0 1 .1 2 .3 2.8.5-.2 1.4-.6 2-.2.5.3.6 1 .1 1.5-.6.6-1.5 1-1.8 1.7.3.8 1.4 1.7 2.6 2 .4.1.6.6.3 1-.5.7-1.7.9-2.7 1-.3.6-.6 1.1-1.2 1.1-.9 0-1.5-.5-2.8-.5s-1.9.5-2.8.5c-.6 0-.9-.5-1.2-1.1-1-.1-2.2-.3-2.7-1-.3-.4-.1-.9.3-1 1.2-.3 2.3-1.2 2.6-2-.3-.7-1.2-1.1-1.8-1.7-.5-.5-.4-1.2.1-1.5.6-.4 1.5 0 2 .2.2-.8.3-1.8.3-2.8C6.8 4.3 9 2 12 2Z"/></svg>',
+  website:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm7.9 6h-3a15.6 15.6 0 0 0-1.3-3.3A8 8 0 0 1 19.9 8ZM12 4.1c.9 1.2 1.9 2.6 2.4 3.9H9.6C10.1 6.7 11.1 5.3 12 4.1ZM4.1 8a8 8 0 0 1 4.3-3.3A15.6 15.6 0 0 0 7.1 8h-3ZM4.2 14a8.2 8.2 0 0 1 0-4h3a16.7 16.7 0 0 0 0 4h-3Zm.9 2h3c.3 1.2.7 2.3 1.3 3.3A8 8 0 0 1 5.1 16Zm6.9 3.9c-.9-1.2-1.9-2.6-2.4-3.9h4.8c-.5 1.3-1.5 2.7-2.4 3.9Zm3.6-.6c.6-1 1-2.1 1.3-3.3h3a8 8 0 0 1-4.3 3.3Zm1.2-5.3a16.7 16.7 0 0 0 0-4h3a8.2 8.2 0 0 1 0 4h-3Z"/></svg>',
+  threads:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg>',
+  pinterest:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg>',
+  rumble:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.4528 13.5458c.8064-.6542.9297-1.8381.2756-2.6445a1.8802 1.8802 0 0 0-.2756-.2756 21.2127 21.2127 0 0 0-4.3121-2.776c-1.066-.51-2.256.2-2.4261 1.414a23.5226 23.5226 0 0 0-.14 5.5021c.116 1.23 1.292 1.964 2.372 1.492a19.6285 19.6285 0 0 0 4.5062-2.704v-.008zm6.9322-5.4002c2.0335 2.228 2.0396 5.637.014 7.8723A26.1487 26.1487 0 0 1 8.2946 23.846c-2.6848.6713-5.4168-.914-6.1662-3.5781-1.524-5.2002-1.3-11.0803.17-16.3045.772-2.744 3.3521-4.4661 6.0102-3.832 4.9242 1.174 9.5443 4.196 13.0764 8.0121v.002z"/></svg>',
+  bluesky:'<svg viewBox="0 0 576 512" aria-hidden="true"><path d="M407.8 294.7c-3.3-.4-6.7-.8-10-1.3 3.4 .4 6.7 .9 10 1.3zM288 227.1C261.9 176.4 190.9 81.9 124.9 35.3 61.6-9.4 37.5-1.7 21.6 5.5 3.3 13.8 0 41.9 0 58.4S9.1 194 15 213.9c19.5 65.7 89.1 87.9 153.2 80.7 3.3-.5 6.6-.9 10-1.4-3.3 .5-6.6 1-10 1.4-93.9 14-177.3 48.2-67.9 169.9 120.3 124.6 164.8-26.7 187.7-103.4 22.9 76.7 49.2 222.5 185.6 103.4 102.4-103.4 28.1-156-65.8-169.9-3.3-.4-6.7-.8-10-1.3 3.4 .4 6.7 .9 10 1.3 64.1 7.1 133.6-15.1 153.2-80.7 5.9-19.9 15-138.9 15-155.5s-3.3-44.7-21.6-52.9c-15.8-7.1-40-14.9-103.2 29.8-66.1 46.6-137.1 141.1-163.2 191.8z"/></svg>',
+  email:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 6.2L4.6 7h14.8L12 11.2Zm0 2.3L3.8 8.2v9.3a.5.5 0 0 0 .5.5h15.4a.5.5 0 0 0 .5-.5V8.2L12 13.5Z"/></svg>'
+
+};
+const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const avatar = document.getElementById("avatar");
+function avatarFallback(){ avatar.style.display = "none"; document.getElementById("initials").style.display = "grid"; }
+avatar.addEventListener("error", avatarFallback);
+if (avatar.complete && avatar.naturalWidth === 0) avatarFallback();
+const socialsEl = document.getElementById("socials");
+const linksEl = document.getElementById("links");
+LINKS.forEach(function(item, i){
+  const a = document.createElement("a");
+  a.href = item.url;
+  a.setAttribute("aria-label", item.title);
+  a.style.setProperty("--brand", item.colour);
+  a.style.animationDelay = (0.15 + i * 0.04) + "s";
+  a.innerHTML = ICONS[item.icon] || "";
+  a.addEventListener("click", function(e){ e.preventDefault(); openSheet(item); });
+  socialsEl.appendChild(a);
+  const card = document.createElement("a");
+  card.className = "card";
+  card.href = item.url;
+  card.dataset.icon = item.icon;
+  card.style.setProperty("--brand", item.colour);
+  card.style.animationDelay = (0.25 + i * 0.05) + "s";
+  card.innerHTML =
+    '<span class="badge">' + (ICONS[item.icon] || "") + "</span>" +
+    '<span class="txt"><span class="title"></span><span class="sub"></span></span>' +
+    '<span class="leader" aria-hidden="true"></span>' +
+    '<span class="arrow">' + ARROW + "</span>";
+  card.querySelector(".title").textContent = item.title;
+  card.querySelector(".sub").textContent = item.subtitle;
+  card.addEventListener("click", function(e){ e.preventDefault(); openSheet(item); });
+  linksEl.appendChild(card);
+});
+/* ===== App sheet: tap a card, it opens big inside the page ===== */
+const DESCRIPTIONS = {
+  instagram: "Photos, reels and daily moments. Follow along and say hello.",
+  youtube: "Videos, updates and everything new, all in one channel.",
+  facebook: "Posts, photos and community updates.",
+  x: "Short updates, thoughts and conversations.",
+  threads: "Casual posts and everyday conversations.",
+  pinterest: "Ideas, inspiration and saved boards.",
+  rumble: "Videos and streams on Rumble.",
+  bluesky: "Posts and conversations on Bluesky."
+};
+const DEEP_LINKS = {
+  instagram: "instagram://user?username=thevidyasingh",
+  youtube: "vnd.youtube://www.youtube.com/@thevidyasingh",
+  facebook: "fb://facewebmodal/f?href=https://www.facebook.com/thevidyasingh",
+  x: "twitter://user?screen_name=thevidyasingh_",
+  threads: "barcelona://user?username=thevidyasingh",
+  pinterest: "pinterest://user/thevidyasingh",
+  rumble: "rumble://user/thevidyasingh",
+  bluesky: "bluesky://profile/thevidyasingh.bsky.social"
+};
+const sheet = document.getElementById("sheet");
+const backdrop = document.getElementById("sheetBackdrop");
+/* Sheet must live on body: inside the animated frame, position:fixed anchors to the frame, not the screen */
+document.body.appendChild(backdrop);
+document.body.appendChild(sheet);
+let currentItem = null;
+let lastFocus = null;
+
+function openSheet(item){
+  currentItem = item;
+  lastFocus = document.activeElement;
+  sheet.dataset.icon = item.icon;
+  sheet.style.setProperty("--brand", item.colour);
+  document.getElementById("sheetBadge").innerHTML = ICONS[item.icon] || "";
+  document.getElementById("sheetTitle").textContent = item.title;
+  document.getElementById("sheetHandle").textContent = item.subtitle;
+  document.getElementById("sheetDesc").textContent = DESCRIPTIONS[item.icon] || "";
+  var openBtn = document.getElementById("sheetOpen");
+  openBtn.href = item.url;
+  openBtn.textContent = "Open in " + item.title.replace(" (Twitter)", "") + " app";
+  sheet.hidden = false;
+  requestAnimationFrame(function(){
+    requestAnimationFrame(function(){
+      backdrop.classList.add("open");
+      sheet.classList.add("open");
+      document.getElementById("sheetOpen").focus({ preventScroll: true });
+    });
+  });
+  document.body.style.overflow = "hidden";
+  if (navigator.vibrate) navigator.vibrate(12);
+}
+function closeSheet(){
+  backdrop.classList.remove("open");
+  sheet.classList.remove("open");
+  document.body.style.overflow = "";
+  setTimeout(function(){ sheet.hidden = true; }, 380);
+  if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+backdrop.addEventListener("click", closeSheet);
+document.getElementById("sheetClose").addEventListener("click", closeSheet);
+document.addEventListener("keydown", function(e){
+  if (e.key === "Escape" && !sheet.hidden) closeSheet();
+});
+let touchY = null;
+sheet.addEventListener("touchstart", function(e){ touchY = e.touches[0].clientY; }, { passive: true });
+sheet.addEventListener("touchmove", function(e){
+  if (touchY === null) return;
+  if (e.touches[0].clientY - touchY > 70){ touchY = null; closeSheet(); }
+}, { passive: true });
+
+document.getElementById("sheetOpen").addEventListener("click", function(e){
+  if (!currentItem) return;
+  var deep = DEEP_LINKS[currentItem.icon];
+  var web = currentItem.url;
+  var isMobile = /Android|iPhone|iPad/i.test(navigator.userAgent);
+  if (!deep || !isMobile) return; /* desktop: plain anchor click, never popup-blocked */
+  e.preventDefault();
+  var went = false;
+  var timer = setTimeout(function(){ if (!went) window.location.href = web; }, 1300);
+  document.addEventListener("visibilitychange", function onVis(){
+    if (document.hidden){ went = true; clearTimeout(timer); }
+    document.removeEventListener("visibilitychange", onVis);
+  });
+  window.location.href = deep;
+});
+document.getElementById("sheetCopy").addEventListener("click", async function(){
+  if (!currentItem) return;
+  try { await navigator.clipboard.writeText(currentItem.url); showToast("Profile link copied!"); }
+  catch (err) { showToast("Copy failed"); }
+});
+
+if ("serviceWorker" in navigator && location.protocol === "https:"){
+  window.addEventListener("load", function(){
+    navigator.serviceWorker.register("sw.js").catch(function(){});
+  });
+}
+
+
+
+
+/* Share: native sheet first, copy-link fallback */
+const toast = document.getElementById("toast");
+let toastTimer;
+function showToast(msg){
+  toast.textContent = msg;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+}
+document.getElementById("share").addEventListener("click", async function(){
+  const data = { title: document.title, text: "All official links of Vidya Singh:", url: location.href };
+  if (navigator.share) {
+    try { await navigator.share(data); return; }
+    catch (err) { if (err && err.name === "AbortError") return; }
+  }
+  try { await navigator.clipboard.writeText(location.href); showToast("Link copied!"); }
+  catch (err) {
+    const ta = document.createElement("textarea");
+    ta.value = location.href;
+    ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); showToast("Link copied!"); }
+    catch (e) { showToast("Copy failed"); }
+    ta.remove();
+  }
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

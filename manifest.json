@@ -1,0 +1,15 @@
+{
+  "name": "Vidya Singh — Official Links",
+  "short_name": "Vidya Singh",
+  "description": "All official social media links of Vidya Singh in one place.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "avatar.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any" }
+  ]
+}
